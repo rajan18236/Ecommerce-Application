@@ -9,9 +9,11 @@ const Orders = () => {
 
     useEffect(() => {
         fetchOrders();
+
+        
     }, []);
 
-    if (!orders || orders.length === 0) {
+    if (!orders || orders.length < 0) {
         return (
             <div className="max-w-6xl mx-auto py-10 mt-10 text-center">
                 <h1 className="text-3xl font-bold mb-8">My Orders</h1>
@@ -25,7 +27,7 @@ const Orders = () => {
         <div className="max-w-6xl mx-auto py-10 mt-10">
             <h1 className="text-3xl font-bold mb-8">My Orders</h1>
 
-            {orders.toReversed().map(order => (
+            {orders && orders.toReversed().map(order => (
                 <div
                     key={order._id}
                     className="bg-white rounded-xl shadow mb-8 p-6"
@@ -45,7 +47,7 @@ const Orders = () => {
                     </div>
 
                     <div className="mt-5">
-                        {order.products.map(item => (
+                        {order.products && order.products.map(item => (
                             <div
                                 key={item._id}
                                 className="flex items-center gap-5 py-4 border-b"

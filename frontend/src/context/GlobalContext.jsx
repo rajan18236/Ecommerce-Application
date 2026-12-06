@@ -244,6 +244,8 @@ const GlobalContext = ({ children }) => {
 
             const orderItems = res.data.orderItems || [];
             setOrders(orderItems);
+            console.log(orderItems);
+            
             return { success: true, orders: orderItems };
         } catch (error) {
             console.log(error);
@@ -274,7 +276,7 @@ const GlobalContext = ({ children }) => {
                     withCredentials: true,
                 }
             );
-            window.location.href = await res.data.url;
+            window.location.href =  res.data.url;
         } catch (error) {
             console.error(error);
         }
