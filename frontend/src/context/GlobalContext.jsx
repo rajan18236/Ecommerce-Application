@@ -274,7 +274,7 @@ const GlobalContext = ({ children }) => {
                     withCredentials: true,
                 }
             );
-            window.location.href = res.data.url;
+            window.location.href = await res.data.url;
         } catch (error) {
             console.error(error);
         }
