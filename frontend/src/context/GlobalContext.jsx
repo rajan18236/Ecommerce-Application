@@ -242,7 +242,7 @@ const GlobalContext = ({ children }) => {
                 }
             );
 
-            const orderItems = res.data.orderItems || [];
+            const orderItems = await res.data.orderItems || [];
             setOrders(orderItems);
             console.log(orderItems);
             
