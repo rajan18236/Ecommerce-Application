@@ -136,12 +136,12 @@ const Footer = () => {
 
               <div className="flex items-center gap-3">
                 <FaPhone size={18} />
-                <span>+977 98XXXXXXXX</span>
+                <span>+977 9828112898</span>
               </div>
 
               <div className="flex items-center gap-3">
                <GoMail size={18} />
-                <span>support@shopease.com</span>
+                <span>support@ecommerce.com</span>
               </div>
 
             </div>
